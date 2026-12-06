@@ -66,7 +66,7 @@ and return `assertions.Chain()` so the specific type is preserved. The exception
 - Shared compiler rules, test defaults and packaging assets come from `MrKWatkins.CSharpConventions`.
 - Verify whitespace with `dotnet format whitespace src/Assertions.sln --no-restore --verify-no-changes`.
 
-- **Target:** .NET 10.0 with C# preview language features
+- **Target:** .NET 11.0 with C# preview language features
 - **Nullable reference types:** enabled; warnings are errors
 - **Implicit usings** include `System.Diagnostics.CodeAnalysis`, `System.Diagnostics.Contracts`, `Pure` (aliased), and `JetBrains.Annotations`
 - **JetBrains.Annotations:** Use `[Pure]`, `[NoEnumeration]`, `[InstantHandle]` etc. on public API methods

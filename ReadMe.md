@@ -90,7 +90,7 @@ MIT. And I won't change it. Honest.
 Build and test with `dotnet test --solution src/Assertions.sln`. Tests use NUnit and Microsoft Testing Platform.
 
 Handwritten documentation lives in `docs/content`; `docs/site.json` defines navigation and the API assembly input. The shared build action generates, lints and
-validates the site using the documentation image. Run `python3 docs/preview.py` with Docker and the .NET 10 SDK installed, or select **Preview documentation** in a
+validates the site using the documentation image. Run `python3 docs/preview.py` with Docker and the .NET 11 SDK installed, or select **Preview documentation** in a
 JetBrains IDE. The preview is available at `http://localhost:5173/Assertions/`.
 
 **Build and Test** runs on pushes and pull requests. **Release** runs the same validation and optionally publishes packages and documentation in one job. Both

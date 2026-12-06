@@ -50,7 +50,7 @@
   "api": {
     "generator": "sesharp",
     "assemblies": [
-      "src/MrKWatkins.Assertions/bin/Release/net10.0/MrKWatkins.Assertions.dll"
+      "src/MrKWatkins.Assertions/bin/Release/net11.0/MrKWatkins.Assertions.dll"
     ]
   }
 }
